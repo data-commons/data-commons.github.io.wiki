@@ -1,4 +1,4 @@
-Ideas for independent commons projects -
+##Ideas for independent commons projects
 - Data Ingestion
 - Data Preparation
 - Data Sampling
